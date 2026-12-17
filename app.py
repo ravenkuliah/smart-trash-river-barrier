@@ -161,7 +161,7 @@ def dashboard():
         with left:
             if len(valid):
                 fm = folium.Map(location=[valid["Latitude"].mean(), valid["Longitude"].mean()], zoom_start=10,
-                                tiles="CartoDB positron", control_scale=True)
+                                tiles="OpenStreetMap", control_scale=True)
                 for _, d in valid.iterrows():
                     s, a, m, c = results[d["ID"]]
                     pop = (f"<b>{d['Nama alat']}</b><br>ID: {d['ID']}<br>Lokasi: {d['Lokasi']}<br>"
